@@ -1,0 +1,123 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+.logo{
+    margin: 10px 40px;
+}
+.logo img{
+    width: 110px;
+}
+
+.nav-items ul{
+    margin: 28px 90px;
+}
+
+.nav-items ul li{
+    display: inline;
+    margin-right: 35px;
+}
+
+
+.carousel-item{
+ padding: 0 15px;  
+}
+
+
+
+
+.section-2{
+    padding: 50px 0;
+    text-align: center;
+}
+
+.section-2 h5, h2{
+    font-weight: bold;
+}
+.bike-list ul{
+    padding-top: 15px;
+}
+
+.bike-list ul li{
+    display: inline;
+    padding: 0px 30px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.bike-list ul li a{
+    color: black;
+    border-bottom: 2px solid black;
+    text-decoration: none;
+    padding-bottom: 8px;
+}
+
+.bike-list ul li a:hover{
+    text-decoration: none;
+    border: none;
+    color: rgb(255, 0, 72);
+}
+
+.section-3{
+    padding: 60px 0;
+    display: flex;
+    margin: 10px 10px;
+    justify-content: center;
+}
+
+
+.bike-slider{
+    width: 30%;
+    
+}
+.bike-content{
+    width: 35%;
+    padding: 30px 15px;
+}
+
+.bike-content button{
+    margin: 5px 0;
+    background-color: black;
+    color: #ffffff;
+    padding: 7px 25px;
+}
+
+.section-4{
+ background-color: #e4e4e4;
+
+}
+
+.scooter{
+    text-align: center;
+    padding: 30px 0;
+}
+
+.scooter-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.scooter-image{
+    width: 30%;
+}
+
+.scooter-details{
+    width: 30%;
+    padding: 90px 20px;
+}
+
+.scooter-details button{
+    margin: 8px 0;
+    background-color: black;
+    color: #ffffff;
+    padding: 7px 25px;
+}
